@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1759339595 source:c:\users\aaesr\onedrive\masaüstü\odev\odev\ilksoru.c
+	<stdio.h>
+	<stdlib.h>
+
+1759339303 source:c:\users\aaesr\onedrive\masaüstü\odev\odev\ikincisoru.c
+
+1759340202 source:c:\users\aaesr\onedrive\masaüstü\odev\odev\main.c
+	<stdio.h>
+	<stdlib.h>
+
